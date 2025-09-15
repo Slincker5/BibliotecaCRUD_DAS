@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <EnableDefaultItems>false</EnableDefaultItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="Memoria.cs" />
+    <Compile Include="FormSimple.cs" />
+    <Compile Include="FormSimple.Designer.cs" />
+    <Compile Include="FormCliente.cs" />
+    <Compile Include="FormCliente.Designer.cs" />
+    <Compile Include="FormNuevoPrestamo.cs" />
+    <Compile Include="FormNuevoPrestamo.Designer.cs" />
+    <Compile Include="Modelo\Libro.cs" />
+    <Compile Include="Modelo\Cliente.cs" />
+    <Compile Include="Modelo\Prestamo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="FormCliente.resx" />
+    <EmbeddedResource Include="FormNuevoPrestamo.resx" />
+    <EmbeddedResource Include="FormSimple.resx" />
+  </ItemGroup>
+</Project>
